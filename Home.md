@@ -12,5 +12,5 @@ rest.
 
 
 
-[Getting Started]()
+[Getting Started](https://github.com/MyEtherWallet/MEWconnect-web-client/wiki/Getting-Started)
 [Installation]()
